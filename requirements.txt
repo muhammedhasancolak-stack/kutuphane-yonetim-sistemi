@@ -1,1 +1,2 @@
-# Bagimliliklar proje ilerledikce eklenecek
+# Hafta 2 sonu itibariyle sadece Python standart kutuphanesi kullaniliyor.
+# Yapay zeka (Hafta 3) ve arayuz icin gerekli paketler buraya eklenecek.

@@ -18,6 +18,17 @@ Yapay Zeka ile Programlama (Python) dersi proje ödevi. Python ve SQLite kullana
 - data/ : SQLite veritabanı dosyası
 - tests/ : test senaryoları
 
+## Kurulum ve Çalıştırma
+
+```
+python -m venv venv
+venv\Scripts\activate          (Windows)
+python -m src.main             (programı başlatır)
+python -m unittest discover -s tests -t .    (testleri çalıştırır)
+```
+
+Şimdilik sadece Python standart kütüphanesi kullanılıyor, ek paket kurmaya gerek yok.
+
 ## 4 Haftalık Plan
 
 ### Hafta 1: Analiz, Tasarım ve Ortam Kurulumu
@@ -26,13 +37,13 @@ Analiz
 
 - [ ] Ödev gereksinimlerini netleştir
 - [ ] Hocayla kapsam ve arayüz kararını görüş
-- [ ] Modülleri ve özellikleri listele
+- [x] Modülleri ve özellikleri listele
 
 Tasarım
 
-- [ ] Akış diyagramlarını hazırla
-- [ ] Veritabanı tablolarını ve ilişkileri tasarla
-- [ ] Proje klasör yapısını oluştur
+- [x] Akış diyagramlarını hazırla
+- [x] Veritabanı tablolarını ve ilişkileri tasarla
+- [x] Proje klasör yapısını oluştur
 
 Ortam kurulumu
 
@@ -42,12 +53,12 @@ Ortam kurulumu
 
 ### Hafta 2: Veritabanı ve Temel Modüller
 
-- [ ] SQLite veritabanı ve tabloların oluşturulması
-- [ ] Temel CRUD (ekle, oku, güncelle, sil) fonksiyonları
-- [ ] Kitap modülü
-- [ ] Üye modülü
-- [ ] Ödünç/iade modülü
-- [ ] Gecikme ve ceza hesaplama
+- [x] SQLite veritabanı ve tabloların oluşturulması
+- [x] Temel CRUD (ekle, oku, güncelle, sil) fonksiyonları
+- [x] Kitap modülü
+- [x] Üye modülü
+- [x] Ödünç/iade modülü
+- [x] Gecikme ve ceza hesaplama
 
 ### Hafta 3: Yapay Zeka Modülü ve Arayüz
 

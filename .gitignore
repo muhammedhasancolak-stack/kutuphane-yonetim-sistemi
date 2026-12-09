@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Veritabani dosyalari (yerel veri, repoya gitmesin)
+*.db
+*.sqlite3
